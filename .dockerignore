@@ -1,0 +1,11 @@
+.git
+.git/**
+.DS_Store
+assets/.DS_Store
+Thumbs.db
+*.log
+Dockerfile
+DESIGN.md
+screen.png
+.vscode
+.idea

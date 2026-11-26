@@ -9,12 +9,32 @@
     <meta name="author" content="Davi Placco" />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href="https://daviplacco.com/" />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://daviplacco.com/" />
     <meta property="og:title" content="Davi Placco | Senior Full-Stack Developer & Creative Lead" />
     <meta property="og:description" content="High-performance digital products where advanced engineering meets refined design." />
+    <meta property="og:image" content="https://daviplacco.com/assets/profile-davi.webp" />
     <meta property="og:site_name" content="Davi Placco Portfolio" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Davi Placco | Senior Full-Stack Developer & Creative Lead" />
+    <meta name="twitter:description" content="High-performance digital products where advanced engineering meets refined design." />
+    <meta name="twitter:image" content="https://daviplacco.com/assets/profile-davi.webp" />
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Davi Placco",
+            "url": "https://daviplacco.com/",
+            "jobTitle": "Senior Full-Stack Developer & Creative Lead",
+            "image": "https://daviplacco.com/assets/profile-davi.webp",
+            "sameAs": [
+                "https://www.linkedin.com/in/davi-placco-9b943217/",
+                "https://github.com/DaviPlacco",
+                "https://www.behance.net/davibplacco"
+            ]
+        }
+    </script>
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="alternate icon" type="image/png" href="assets/favicon.png" />
     <link rel="apple-touch-icon" href="assets/favicon.png" />
@@ -1165,7 +1185,7 @@
             z-index: 1;
         }
 
-        /* Premium Text Rotation (Letter by Letter) */
+        /* Hero rotating word layout */
         .text-rotating {
             display: flex;
             justify-content: center;
@@ -1746,7 +1766,7 @@
         <!-- Logo -->
         <a href="#hero"
             class="brand-logo flex items-center text-lg md:text-xl pointer-events-auto uppercase z-50 px-5 py-2 bg-black/40 backdrop-blur-xl border border-white/10 rounded-full shadow-2xl">
-            <!-- Dynamic Kinetic Logo Injected via Premium JS -->
+            <!-- Original kinetic scatter logo is injected by the portfolio script. -->
         </a>
 
         <!-- Capsule Nav -->
@@ -1823,7 +1843,7 @@
                 <h1
                     class="text-5xl sm:text-7xl md:text-[10rem] font-black tracking-tighter text-white mb-10 flex flex-col items-center leading-[0.85]">
                     <span class="mb-4 md:mb-8">Digital</span>
-                    <span class="text-rotating">Architect.</span>
+                    <span class="text-rotating" aria-label="Architect">Architect.</span>
                 </h1>
                 <p class="text-gray-400 text-lg md:text-xl max-w-xl mb-14 font-light leading-relaxed mx-auto"
                     style="text-wrap: balance;">
@@ -1884,7 +1904,7 @@
             </div>
             <div class="about-layout observe-me">
                 <figure class="about-portrait">
-                    <img alt="Portrait of Davi Placco" src="assets/profile-davi-cutout.png" width="914" height="981"
+                    <img alt="Portrait of Davi Placco" src="assets/profile-davi-cutout.webp" width="914" height="981"
                         loading="lazy" decoding="async" />
                 </figure>
                 <div class="about-copy">
@@ -1938,8 +1958,30 @@
                             <div
                                 class="glass-card experience-card p-8 md:p-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
                                 <div class="md:w-5/12">
-                                    <span class="text-primary font-bold text-xs tracking-widest block mb-2 uppercase">03/2026 —
+                                    <span class="text-primary font-bold text-xs tracking-widest block mb-2 uppercase">10/2026 —
                                         Present</span>
+                                    <h3 class="text-2xl md:text-3xl font-bold text-white group-hover:text-primary transition-colors">Developer</h3>
+                                    <p class="text-gray-500 font-medium">ISICOM Group | Robotea, TECNEA &amp; ISICOM</p>
+                                </div>
+                                <div class="md:w-7/12">
+                                    <p class="text-gray-400 italic font-light">Responsible for the front-end of a Windows WPF platform being migrated to Vue.js, while maintaining backend contracts and integrations in XAML and C#. Contributing across the Robotea, TECNEA and ISICOM ecosystem.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Exp 2 -->
+                        <div class="timeline-item observe-me group">
+                            <div class="timeline-node" aria-hidden="true">
+                                <div class="timeline-node-pulse"></div>
+                                <div class="timeline-node-core"></div>
+                            </div>
+                            <div class="timeline-connector" aria-hidden="true"></div>
+
+                            <div
+                                class="glass-card experience-card p-8 md:p-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+                                <div class="md:w-5/12">
+                                    <span class="text-primary font-bold text-xs tracking-widest block mb-2 uppercase">03/2026 —
+                                        09/2026</span>
                                     <h3 class="text-2xl md:text-3xl font-bold text-white group-hover:text-primary transition-colors">Senior
                                         Full-Stack Web Developer &amp; Creative Lead</h3>
                                     <p class="text-gray-500 font-medium">Estate Knowledge | Wyoming, USA</p>
@@ -2151,9 +2193,9 @@
                         </div>
 
                         <!-- Main Preview Image: New Mockup -->
-                        <img alt="Aurelius Fintech Mockup"
+                        <img alt="Aurelius Fintech Mockup" width="1024" height="576" loading="lazy" decoding="async"
                             class="absolute inset-0 w-full h-full object-cover transition-all duration-1000 group-hover:scale-110 group-hover:opacity-0 opacity-100"
-                            src="assets/aurelius-mockup.png" />
+                            src="assets/aurelius-mockup.webp" />
 
                         <!-- Scaled Interactive Iframe Container -->
                         <div class="live-preview-container">
@@ -2200,7 +2242,7 @@
                         </div>
 
                         <!-- Main Preview Image -->
-                        <img alt="Vanguarde Calibre 01"
+                        <img alt="Vanguarde Calibre 01" width="1280" height="720" loading="lazy" decoding="async"
                             class="absolute inset-0 w-full h-full object-cover transition-all duration-1000 group-hover:scale-110 group-hover:opacity-0 opacity-100"
                             src="https://daviplacco.github.io/vanguarde-calibre-01/watch-hero.png" />
 
@@ -2241,9 +2283,9 @@
                         </div>
 
                         <!-- Main Preview Image -->
-                        <img alt="Finance Platform"
+                        <img alt="Finance Platform" width="618" height="498" loading="lazy" decoding="async"
                             class="absolute inset-0 w-full h-full object-cover transition-all duration-1000 group-hover:scale-110 group-hover:opacity-0 opacity-100"
-                            src="assets/finance-mockup.png" />
+                            src="assets/finance-mockup.webp" />
 
                         <!-- Scaled Interactive Iframe Container -->
                         <div class="live-preview-container">
@@ -2564,7 +2606,7 @@
                                 <span class="text-[10px] font-black text-gray-400 tracking-wider">95%</span>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-sm tracking-wide">React</h4>
+                                <h3 class="text-white font-bold text-sm tracking-wide">React</h3>
                                 <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-0.5">Front-end Env</p>
                             </div>
                             <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
@@ -2579,7 +2621,7 @@
                                 <span class="text-[10px] font-black text-gray-400 tracking-wider">90%</span>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-sm tracking-wide">TypeScript</h4>
+                                <h3 class="text-white font-bold text-sm tracking-wide">TypeScript</h3>
                                 <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-0.5">Strong Type</p>
                             </div>
                             <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
@@ -2594,7 +2636,7 @@
                                 <span class="text-[10px] font-black text-gray-400 tracking-wider">95%</span>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-sm tracking-wide">Figma</h4>
+                                <h3 class="text-white font-bold text-sm tracking-wide">Figma</h3>
                                 <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-0.5">UI/UX Config</p>
                             </div>
                             <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
@@ -2609,7 +2651,7 @@
                                 <span class="text-[10px] font-black text-gray-400 tracking-wider">85%</span>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-sm tracking-wide">Next.js</h4>
+                                <h3 class="text-white font-bold text-sm tracking-wide">Next.js</h3>
                                 <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-0.5">App Framework</p>
                             </div>
                             <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
@@ -2624,7 +2666,7 @@
                                 <span class="text-[10px] font-black text-gray-400 tracking-wider">95%</span>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-sm tracking-wide">Tailwind CSS</h4>
+                                <h3 class="text-white font-bold text-sm tracking-wide">Tailwind CSS</h3>
                                 <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-0.5">Styling Engine</p>
                             </div>
                             <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
@@ -2639,7 +2681,7 @@
                                 <span class="text-[10px] font-black text-gray-400 tracking-wider">90%</span>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-sm tracking-wide">WordPress</h4>
+                                <h3 class="text-white font-bold text-sm tracking-wide">WordPress</h3>
                                 <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-0.5">CMS Control</p>
                             </div>
                             <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
@@ -2654,7 +2696,7 @@
                                 <span class="text-[10px] font-black text-gray-400 tracking-wider">80%</span>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-sm tracking-wide">Salesforce</h4>
+                                <h3 class="text-white font-bold text-sm tracking-wide">Salesforce</h3>
                                 <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-0.5">CRM Solutions</p>
                             </div>
                             <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
@@ -2669,7 +2711,7 @@
                                 <span class="text-[10px] font-black text-gray-400 tracking-wider">85%</span>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-sm tracking-wide">SEO</h4>
+                                <h3 class="text-white font-bold text-sm tracking-wide">SEO</h3>
                                 <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-0.5">Rank Strategy</p>
                             </div>
                             <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
@@ -2684,7 +2726,7 @@
                                 <span class="text-[10px] font-black text-gray-400 tracking-wider">95%</span>
                             </div>
                             <div>
-                                <h4 class="text-white font-bold text-sm tracking-wide">Git Control</h4>
+                                <h3 class="text-white font-bold text-sm tracking-wide">Git Control</h3>
                                 <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-0.5">Versioning</p>
                             </div>
                             <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
@@ -2712,6 +2754,10 @@
                     </a>
                     <div class="flex flex-wrap justify-center gap-6 sm:gap-12">
                         <a class="social-link text-gray-400 font-bold tracking-widest uppercase text-xs"
+                            href="https://wa.me/351910728668?text=Hello%20Davi%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Contact Davi Placco via WhatsApp">
+                            <span class="link-text">WhatsApp</span>
+                        </a>
+                        <a class="social-link text-gray-400 font-bold tracking-widest uppercase text-xs"
                             href="https://www.linkedin.com/in/davi-placco-9b943217a/" target="_blank" rel="noopener noreferrer">
                             <span class="link-text">LinkedIn</span>
                         </a>
@@ -2731,7 +2777,7 @@
         <footer class="py-12 px-8 md:px-24 border-t border-white/5 bg-black/40 backdrop-blur-xl">
             <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
                 <a href="#hero" class="brand-logo flex items-center text-lg uppercase cursor-pointer">
-                    <!-- Dynamic Kinetic Logo Injected via Premium JS -->
+            <!-- Original kinetic scatter logo is injected by the portfolio script. -->
                 </a>
                 <p class="text-gray-500 text-[10px] sm:text-xs font-bold tracking-[0.1em] sm:tracking-[0.2em] uppercase text-center max-w-[280px] sm:max-w-none leading-relaxed">
                     © <span id="current-year"></span> DAVI PLACCO. ALL RIGHTS RESERVED.
@@ -2762,9 +2808,9 @@
                             <span id="toastBadgeText">Available for Projects</span>
                         </span>
                     </div>
-                    <h4 class="text-sm font-bold text-white tracking-tight leading-tight mb-1 group-hover:text-primary transition-colors" id="toastTitle">
+                    <p class="text-sm font-bold text-white tracking-tight leading-tight mb-1 group-hover:text-primary transition-colors" id="toastTitle">
                         Let's build something extraordinary.
-                    </h4>
+                    </p>
                     <p class="text-xs text-gray-400 font-light leading-relaxed mb-3" id="toastDesc">
                         Have a project in mind or looking for a Senior Full-Stack Engineer / UI Designer?
                     </p>
@@ -3094,76 +3140,63 @@
             premiumMarquee.addEventListener('mouseleave', () => targetPlaybackRate(1.0));
         }
 
-        // --- Premium Glitch / Disperse Logo Logic ---
+        // --- Original Kinetic Scatter / Disperse Logo Logic ---
         const brandLogos = document.querySelectorAll('.brand-logo');
-        const rGen = (min, max) => Math.random() * (max - min) + min;
+        const randomBetween = (min, max) => Math.random() * (max - min) + min;
 
-        brandLogos.forEach(logo => {
+        brandLogos.forEach((logo) => {
             const wrap = document.createElement('div');
-            wrap.className = "flex items-center relative gap-1.5";
+            wrap.className = 'flex items-center relative gap-1.5';
 
-            // First Name - Extra Light
-            const p1 = document.createElement('div');
-            p1.className = "flex text-white font-extralight tracking-[0.15em]";
-            "DAVI".split('').forEach(char => {
-                const s = document.createElement('span');
-                s.className = "frag-chr inline-block transition-all duration-[700ms] ease-[cubic-bezier(0.16,1,0.3,1)]";
-                s.textContent = char;
-                s.style.setProperty('--tx', `${rGen(-35, 35)}px`);
-                s.style.setProperty('--ty', `${rGen(-35, 35)}px`);
-                s.style.setProperty('--tr', `${rGen(-60, 60)}deg`);
-                p1.appendChild(s);
+            const firstName = document.createElement('div');
+            firstName.className = 'flex text-white font-extralight tracking-[0.15em]';
+            'DAVI'.split('').forEach((char) => {
+                const span = document.createElement('span');
+                span.className = 'frag-chr inline-block transition-all duration-[700ms] ease-[cubic-bezier(0.16,1,0.3,1)]';
+                span.textContent = char;
+                span.style.setProperty('--tx', `${randomBetween(-35, 35)}px`);
+                span.style.setProperty('--ty', `${randomBetween(-35, 35)}px`);
+                span.style.setProperty('--tr', `${randomBetween(-60, 60)}deg`);
+                firstName.appendChild(span);
             });
 
-            // Last Name - Black & Gradient Azul mathematically stretched across spans to prevent clipping
-            const text2 = "PLACCO";
-            const p2 = document.createElement('div');
-            p2.className = "flex font-black tracking-tight";
-            text2.split('').forEach((char, idx) => {
-                const s = document.createElement('span');
-                const pct = idx * (100 / (text2.length - 1));
-                s.className = "frag-chr inline-block text-transparent bg-clip-text transition-all duration-[700ms] ease-[cubic-bezier(0.16,1,0.3,1)]";
-                s.style.backgroundImage = 'linear-gradient(to right, #0052ff, #93c5fd)';
-                s.style.webkitBackgroundClip = 'text'; // Safari support explicitly added
-                s.style.backgroundSize = `${text2.length * 100}% 100%`;
-                s.style.backgroundPosition = `${pct}% 0`;
-                s.textContent = char;
-                s.style.setProperty('--tx', `${rGen(-35, 35)}px`);
-                s.style.setProperty('--ty', `${rGen(-35, 35)}px`);
-                s.style.setProperty('--tr', `${rGen(-60, 60)}deg`);
-                p2.appendChild(s);
+            const lastName = document.createElement('div');
+            lastName.className = 'flex font-black tracking-tight';
+            'PLACCO'.split('').forEach((char, index, chars) => {
+                const span = document.createElement('span');
+                const percentage = index * (100 / (chars.length - 1));
+                span.className = 'frag-chr inline-block text-transparent bg-clip-text transition-all duration-[700ms] ease-[cubic-bezier(0.16,1,0.3,1)]';
+                span.style.backgroundImage = 'linear-gradient(to right, #0052ff, #93c5fd)';
+                span.style.webkitBackgroundClip = 'text';
+                span.style.backgroundSize = `${chars.length * 100}% 100%`;
+                span.style.backgroundPosition = `${percentage}% 0`;
+                span.textContent = char;
+                span.style.setProperty('--tx', `${randomBetween(-35, 35)}px`);
+                span.style.setProperty('--ty', `${randomBetween(-35, 35)}px`);
+                span.style.setProperty('--tr', `${randomBetween(-60, 60)}deg`);
+                lastName.appendChild(span);
             });
 
-            wrap.appendChild(p1);
-            wrap.appendChild(p2);
+            wrap.append(firstName, lastName);
             logo.appendChild(wrap);
 
-            // Scatter Matrix Interactivity (Dynamic Randomization on Hover)
             logo.addEventListener('mouseenter', () => {
-                logo.querySelectorAll('.frag-chr').forEach((el, index) => {
-                    const delay = index * 12; // 12ms stagger wave
-
-                    // Generate wild new random directions purely per-interaction (Infinite possibilities)
-                    const nTx = rGen(-40, 40);
-                    const nTy = rGen(-40, 40);
-                    const nTr = rGen(-60, 60);
-
-                    el.style.transitionDelay = `${delay}ms`;
-                    el.style.transform = `translate(${nTx}px, ${nTy}px) rotate(${nTr}deg) scale(1.4)`;
-                    el.style.opacity = '0.35';
-                    el.style.filter = 'blur(4px)';
+                logo.querySelectorAll('.frag-chr').forEach((element, index) => {
+                    const delay = index * 12;
+                    element.style.transitionDelay = `${delay}ms`;
+                    element.style.transform = `translate(${randomBetween(-40, 40)}px, ${randomBetween(-40, 40)}px) rotate(${randomBetween(-60, 60)}deg) scale(1.4)`;
+                    element.style.opacity = '0.35';
+                    element.style.filter = 'blur(4px)';
                 });
             });
 
             logo.addEventListener('mouseleave', () => {
-                logo.querySelectorAll('.frag-chr').forEach((el, index) => {
-                    // Reverse stagger to reform in reverse order elegantly
-                    const totalChars = logo.querySelectorAll('.frag-chr').length;
-                    const delay = (totalChars - 1 - index) * 12;
-                    el.style.transitionDelay = `${delay}ms`;
-                    el.style.transform = 'none';
-                    el.style.opacity = '1';
-                    el.style.filter = 'none';
+                const characters = logo.querySelectorAll('.frag-chr');
+                characters.forEach((element, index) => {
+                    element.style.transitionDelay = `${(characters.length - 1 - index) * 12}ms`;
+                    element.style.transform = 'none';
+                    element.style.opacity = '1';
+                    element.style.filter = 'none';
                 });
             });
         });
@@ -3310,7 +3343,6 @@
 
             let autoHideTimeout = null;
             const DISPLAY_DURATION = 15000; // 15 seconds on screen
-            const REPEAT_INTERVAL = 5 * 60 * 1000; // Exactly 5 minutes (300,000 ms)
             let isHovered = false;
 
             function renderToast(index) {
@@ -3377,11 +3409,8 @@
                 });
             }
 
-            // Initial appearance after 8 seconds of engagement
+            // Show once after 8 seconds of engagement; avoid periodic DOM resets that can look like a page refresh.
             setTimeout(showToast, 8000);
-
-            // Repeat dynamic rotation every 5 minutes
-            setInterval(showToast, REPEAT_INTERVAL);
         })();
 
         // Keep marquee motion and blur tied to the exact letter under the pointer.
